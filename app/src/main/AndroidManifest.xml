@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SmartTasks"
+        tools:targetApi="34">
+
+        <!-- Màn hình chính -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.SmartTasks">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Màn hình quên mật khẩu -->
+        <activity
+            android:name=".ForgetPasswordActivity"
+            android:exported="false"
+            android:label="Forget Password"
+            android:theme="@style/Theme.SmartTasks" />
+
+        <!-- Màn hình nhập mã xác minh -->
+        <activity
+            android:name=".VerifyCodeActivity"
+            android:exported="false"
+            android:label="Verify Code"
+            android:theme="@style/Theme.SmartTasks" />
+
+        <!-- Màn hình tạo mật khẩu mới -->
+        <activity
+            android:name=".CreatePasswordActivity"
+            android:exported="false"
+            android:label="Create Password"
+            android:theme="@style/Theme.SmartTasks" />
+
+        <!-- Màn hình xác nhận (thành công) -->
+        <activity
+            android:name=".ConfirmActivity"
+            android:exported="false"
+            android:label="Success"
+            android:theme="@style/Theme.SmartTasks" />
+
+    </application>
+</manifest>
